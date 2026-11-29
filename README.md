@@ -44,23 +44,23 @@ Audio Spectrum displays the audio currently playing on your system directly in t
 
 ### Amber Analyzer
 
-![Amber Analyzer](screenshots/amber-analyzer.png)
+![Amber Analyzer](screenshots/amber-analyzer.gif)
 
 ### Cassette Deck
 
-![Cassette Deck](screenshots/cassette-deck.png)
+![Cassette Deck](screenshots/cassette-deck.gif)
 
 ### LED Tower
 
-![LED Tower](screenshots/led-tower.png)
+![LED Tower](screenshots/led-tower.gif)
 
 ### Neon Line
 
-![Neon Line](screenshots/neon-line.png)
+![Neon Line](screenshots/neon-line.gif)
 
 ### Pixel Plasma
 
-![Pixel Plasma](screenshots/pixel-plasma.png)
+![Pixel Plasma](screenshots/pixel-plasma.gif)
 
 ## Requirements
 
