@@ -106,7 +106,7 @@ Report bugs or request features through [GitHub Issues](https://github.com/Crazy
 
 ## License
 
-Copyright (C) 2026 CrazySwede
+Copyright (C) 2026 CrazySwede87
 
 Audio Spectrum is free software licensed under the GNU General Public License version 3 (GPL-3.0). See [LICENSE](LICENSE) for the full license text.
 
