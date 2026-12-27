@@ -1,0 +1,256 @@
+{
+    "appearance": {
+        "type": "section",
+        "title": "Audio Spectrum — Display",
+        "keys": [
+            "skin_picker",
+            "cava_source",
+            "bar_count",
+            "channel_mode",
+            "stereo_separator",
+            "sensitivity",
+            "wheel_sensitivity",
+            "frequency_balance",
+            "bar_width",
+            "height_mode",
+            "height",
+            "vertical_alignment",
+            "separator",
+            "panel_color_mode",
+            "show_tooltip"
+        ],
+        "description": "Audio Spectrum display settings"
+    },
+    "skin_picker": {
+        "type": "custom",
+        "description": "Spectrum design",
+        "options": {
+            "Classic LED": "classic",
+            "80s Car Stereo": "stereo80",
+            "Dot Matrix": "dotmatrix",
+            "Classic Spectrum": "spectrum",
+            "Fire": "fire",
+            "Neon Line": "neon",
+            "VU Meter": "vu",
+            "1980s Digital": "digital80",
+            "Oscilloscope": "oscilloscope",
+            "Classic Neon": "classicneon",
+            "Vacuum Fluorescent": "vacuumfluorescent",
+            "Amber Analyzer": "amberanalyzer",
+            "LED Tower": "ledtower",
+            "Futuristic Dashboard": "futuristicdashboard",
+            "Oscilloscope Blocks": "oscilloscopeblocks",
+            "Cassette Deck": "cassettedeck",
+            "Pixel Plasma": "pixelplasma",
+            "Wide Boys": "electriccoral",
+            "Pulse": "pulse"
+        },
+        "file": "SkinChooser.py",
+        "widget": "SkinChooser"
+    },
+    "cava_source": {
+        "type": "combobox",
+        "default": "auto",
+        "description": "CAVA source",
+        "options": {
+            "Auto detect": "auto",
+            "System CAVA": "system",
+            "Private CAVA": "private"
+        },
+        "tooltip": "Auto detect prefers a compatible private CAVA, then system CAVA. Private CAVA warns if it has to fall back to the system version."
+    },
+    "bar_count": {
+        "type": "spinbutton",
+        "default": 60,
+        "min": 20,
+        "max": 200,
+        "step": 10,
+        "units": "EQ bars",
+        "description": "Visible spectrum bar count"
+    },
+    "channel_mode": {
+        "type": "combobox",
+        "default": "combined",
+        "description": "Spectrum channel mode",
+        "options": {
+            "Combined": "combined",
+            "Stereo – Treble center": "treble",
+            "Stereo – Bass center": "bass"
+        },
+        "tooltip": "Stereo requires at least 60 bars. Below 60, Combined is used until you raise the bar count again."
+    },
+    "stereo_separator": {
+        "type": "switch",
+        "default": true,
+        "description": "Stereo center separator",
+        "tooltip": "Show a divider between the left and right channels in stereo mode."
+    },
+    "sensitivity": {
+        "type": "spinbutton",
+        "default": 650,
+        "min": 5,
+        "max": 1000,
+        "step": 1,
+        "units": "%",
+        "description": "Audio Spectrum input sensitivity"
+    },
+    "wheel_sensitivity": {
+        "type": "switch",
+        "default": false,
+        "description": "Adjust sensitivity with Ctrl + mouse wheel",
+        "tooltip": "Hold Ctrl and scroll up or down over the spectrum to change its sensitivity. A short readout shows the new value."
+    },
+    "frequency_balance": {
+        "type": "combobox",
+        "default": "original",
+        "description": "Spectrum frequency balance",
+        "options": {
+            "Original": "original",
+            "Balanced EQ": "balanced",
+            "Treble enhanced": "treble"
+        },
+        "tooltip": "Original keeps the existing response. Balanced EQ lifts mids and treble. Treble enhanced gives high frequencies a stronger boost. Only the display changes."
+    },
+    "bar_width": {
+        "type": "spinbutton",
+        "default": 4,
+        "min": 1,
+        "max": 10,
+        "step": 0.5,
+        "units": "PX",
+        "description": "Spectrum bar thickness"
+    },
+    "height_mode": {
+        "type": "combobox",
+        "default": "auto",
+        "description": "Spectrum height mode",
+        "options": {
+            "Use full panel height": "auto",
+            "Use custom height": "manual"
+        }
+    },
+    "height": {
+        "type": "spinbutton",
+        "default": 24,
+        "min": 10,
+        "max": 60,
+        "step": 1,
+        "units": "PX",
+        "description": "Custom spectrum height",
+        "dependency": "height_mode=manual"
+    },
+    "vertical_alignment": {
+        "type": "combobox",
+        "default": "center",
+        "description": "Spectrum vertical position",
+        "options": {
+            "Align to panel top": "top",
+            "Center in panel": "center",
+            "Align to panel bottom": "bottom"
+        },
+        "dependency": "height_mode=manual"
+    },
+    "separator": {
+        "type": "spinbutton",
+        "default": 0.8,
+        "min": 0,
+        "max": 3,
+        "step": 0.1,
+        "units": "PX",
+        "description": "Gap between spectrum bars"
+    },
+    "panel_color_mode": {
+        "type": "combobox",
+        "default": "auto",
+        "description": "Panel color mode",
+        "tooltip": "Automatically detect the panel background, or force the light/dark skin variant",
+        "options": {
+            "Auto detect": "auto",
+            "Light panel": "light",
+            "Dark panel": "dark"
+        }
+    },
+    "show_tooltip": {
+        "type": "switch",
+        "default": true,
+        "description": "Show spectrum details on hover",
+        "tooltip": "Show versions, skin, visible bars, sensitivity and FPS. Installation help stays available when CAVA is missing."
+    },
+    "animation": {
+        "type": "section",
+        "title": "Audio Spectrum — Motion",
+        "keys": [
+            "fps",
+            "gravity",
+            "peak_hold"
+        ],
+        "description": "Audio Spectrum motion settings"
+    },
+    "fps": {
+        "type": "combobox",
+        "default": "25",
+        "description": "FPS",
+        "options": {
+            "20 FPS": "20",
+            "25 FPS": "25",
+            "30 FPS": "30",
+            "60 FPS": "60"
+        }
+    },
+    "gravity": {
+        "type": "spinbutton",
+        "default": 500,
+        "min": 50,
+        "max": 1000,
+        "step": 25,
+        "units": "%",
+        "description": "Spectrum fall speed (higher is faster)"
+    },
+    "peak_hold": {
+        "type": "spinbutton",
+        "default": 0,
+        "min": 0,
+        "max": 2000,
+        "step": 50,
+        "units": "ms",
+        "description": "Peak marker hold time (0 disables it)"
+    },
+    "reset": {
+        "type": "section",
+        "title": "Audio Spectrum — Reset",
+        "keys": [
+            "restore_defaults"
+        ],
+        "description": "Audio Spectrum reset controls"
+    },
+    "restore_defaults": {
+        "type": "button",
+        "description": "Reset Audio Spectrum settings",
+        "callback": "_restoreDefaultSettings",
+        "tooltip": "Reset every Audio Spectrum option to its original value"
+    },
+    "cava_profile": {
+        "type": "generic",
+        "default": ""
+    },
+    "legacy_sensitivity": {
+        "type": "generic",
+        "default": 23
+    },
+    "modern_sensitivity": {
+        "type": "generic",
+        "default": 650
+    },
+    "dismissed_cava_install": {
+        "type": "generic",
+        "default": false
+    },
+    "hide_cava_notice": {
+        "type": "generic",
+        "default": false
+    },
+    "skin": {
+        "type": "generic",
+        "default": "classic"
+    }
+}

@@ -1,0 +1,466 @@
+# Audio Spectrum 2.0
+# Original translation and source credits: CrazySwede87, CrazySwede87, 2026.
+# This file is put in the public domain.
+msgid ""
+msgstr ""
+"Project-Id-Version: audio-spectrum-github@CrazySwede87 2.0\n"
+"POT-Creation-Date: 2026-12-25 15:40+0100\n"
+"PO-Revision-Date: 2026-12-25 15:40+0100\n"
+"Last-Translator: Audio Spectrum contributors\n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: applet.js:240
+msgid "Restart Audio Spectrum"
+msgstr ""
+
+#: applet.js:257
+msgid "Could not restart Audio Spectrum."
+msgstr ""
+
+#: applet.js:312
+#: applet.js:355
+msgid "Install CAVA"
+msgstr ""
+
+#: applet.js:313
+msgid "CAVA is missing. Right-click Audio Spectrum and choose Install CAVA."
+msgstr ""
+
+#: applet.js:335
+msgid "Could not open the installer. Install the cava package using your system's package manager."
+msgstr ""
+
+#: applet.js:336
+msgid "Audio Spectrum needs CAVA to display the spectrum. Would you like to install it now?"
+msgstr ""
+
+#: applet.js:337
+msgid "You can also right-click the applet later and choose Install CAVA."
+msgstr ""
+
+#: applet.js:343
+#: applet.js:808
+msgid "OK"
+msgstr ""
+
+#: applet.js:343
+msgid "Later"
+msgstr ""
+
+#: applet.js:522
+msgid "Private CAVA 1.0 or later is unavailable. Using system CAVA."
+msgstr ""
+
+#: applet.js:523
+msgid "Private CAVA is unavailable. Run Easy Install to install it."
+msgstr ""
+
+#: applet.js:680
+msgid "Check for CAVA updates"
+msgstr ""
+
+#: applet.js:704
+msgid "Could not verify an update for the active CAVA. Check your system's package manager."
+msgstr ""
+
+#: applet.js:706
+msgid "The active CAVA is outside the system package path. Updating the system package may not change it."
+msgstr ""
+
+#: applet.js:729
+msgid "No newer version of CAVA is available in the local package list."
+msgstr ""
+
+#: applet.js:742
+msgid "The CAVA package is on hold."
+msgstr ""
+
+#: applet.js:744
+msgid "Available from your package manager: CAVA %s"
+msgstr ""
+
+#: applet.js:756
+msgid "Active CAVA: %s"
+msgstr ""
+
+#: applet.js:758
+msgid "Audio Spectrum — CAVA updates"
+msgstr ""
+
+#: applet.js:761
+msgid "Close"
+msgstr ""
+
+#: applet.js:773
+msgid "Open Update Manager"
+msgstr ""
+
+#: applet.js:779
+msgid "Open your system's package manager to review updates."
+msgstr ""
+
+#: applet.js:800
+msgid "Audio Spectrum — CAVA compatibility"
+msgstr ""
+
+#: applet.js:801
+msgid "CAVA %s detected. Compatibility mode is active. Audio Spectrum has adjusted the frequency balance for this version."
+msgstr ""
+
+#: applet.js:803
+msgid "Don't show this message again"
+msgstr ""
+
+#: applet.js:943
+#: applet.js:963
+msgid "Sensitivity: %s"
+msgstr ""
+
+#: applet.js:954
+msgid "Unknown skin"
+msgstr ""
+
+#: applet.js:957
+msgid "CAVA (version unknown)"
+msgstr ""
+
+#: applet.js:958
+msgid "Private"
+msgstr ""
+
+#: applet.js:958
+msgid "System"
+msgstr ""
+
+#: applet.js:959
+msgid "%s bars"
+msgstr ""
+
+#: applet.js:966
+#. settings-schema.json->frequency_balance->options
+msgid "Original"
+msgstr ""
+
+#: applet.js:967
+msgid "%s FPS"
+msgstr ""
+
+#: applet.js:1353
+msgid "Restart CAVA"
+msgstr ""
+
+#. metadata.json->name
+msgid "Audio Spectrum (GitHub)"
+msgstr ""
+
+#. metadata.json->description
+msgid "System audio spectrum for the Cinnamon panel with optional private CAVA."
+msgstr ""
+
+#. settings-schema.json->appearance->title
+msgid "Audio Spectrum — Display"
+msgstr ""
+
+#. settings-schema.json->appearance->description
+msgid "Audio Spectrum display settings"
+msgstr ""
+
+#. settings-schema.json->skin_picker->description
+msgid "Spectrum design"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Classic LED"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "80s Car Stereo"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Dot Matrix"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Classic Spectrum"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Fire"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Neon Line"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "VU Meter"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "1980s Digital"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Oscilloscope"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Classic Neon"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Vacuum Fluorescent"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Amber Analyzer"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "LED Tower"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Futuristic Dashboard"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Oscilloscope Blocks"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Cassette Deck"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Pixel Plasma"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Wide Boys"
+msgstr ""
+
+#. settings-schema.json->skin_picker->options
+msgid "Pulse"
+msgstr ""
+
+#. settings-schema.json->cava_source->description
+msgid "CAVA source"
+msgstr ""
+
+#. settings-schema.json->cava_source->tooltip
+msgid "Auto detect prefers a compatible private CAVA, then system CAVA. Private CAVA warns if it has to fall back to the system version."
+msgstr ""
+
+#. settings-schema.json->cava_source->options
+msgid "System CAVA"
+msgstr ""
+
+#. settings-schema.json->cava_source->options
+msgid "Private CAVA"
+msgstr ""
+
+#. settings-schema.json->bar_count->description
+msgid "Visible spectrum bar count"
+msgstr ""
+
+#. settings-schema.json->bar_count->units
+msgid "EQ bars"
+msgstr ""
+
+#. settings-schema.json->channel_mode->description
+msgid "Spectrum channel mode"
+msgstr ""
+
+#. settings-schema.json->channel_mode->tooltip
+msgid "Stereo requires at least 60 bars. Below 60, Combined is used until you raise the bar count again."
+msgstr ""
+
+#. settings-schema.json->channel_mode->options
+msgid "Combined"
+msgstr ""
+
+#. settings-schema.json->channel_mode->options
+msgid "Stereo – Treble center"
+msgstr ""
+
+#. settings-schema.json->channel_mode->options
+msgid "Stereo – Bass center"
+msgstr ""
+
+#. settings-schema.json->stereo_separator->description
+msgid "Stereo center separator"
+msgstr ""
+
+#. settings-schema.json->stereo_separator->tooltip
+msgid "Show a divider between the left and right channels in stereo mode."
+msgstr ""
+
+#. settings-schema.json->sensitivity->description
+msgid "Audio Spectrum input sensitivity"
+msgstr ""
+
+#. settings-schema.json->sensitivity->units
+#. settings-schema.json->gravity->units
+msgid "%"
+msgstr ""
+
+#. settings-schema.json->wheel_sensitivity->description
+msgid "Adjust sensitivity with Ctrl + mouse wheel"
+msgstr ""
+
+#. settings-schema.json->wheel_sensitivity->tooltip
+msgid "Hold Ctrl and scroll up or down over the spectrum to change its sensitivity. A short readout shows the new value."
+msgstr ""
+
+#. settings-schema.json->frequency_balance->description
+msgid "Spectrum frequency balance"
+msgstr ""
+
+#. settings-schema.json->frequency_balance->tooltip
+msgid "Original keeps the existing response. Balanced EQ lifts mids and treble. Treble enhanced gives high frequencies a stronger boost. Only the display changes."
+msgstr ""
+
+#. settings-schema.json->frequency_balance->options
+msgid "Balanced EQ"
+msgstr ""
+
+#. settings-schema.json->frequency_balance->options
+msgid "Treble enhanced"
+msgstr ""
+
+#. settings-schema.json->bar_width->description
+msgid "Spectrum bar thickness"
+msgstr ""
+
+#. settings-schema.json->bar_width->units
+#. settings-schema.json->height->units
+#. settings-schema.json->separator->units
+msgid "PX"
+msgstr ""
+
+#. settings-schema.json->height_mode->description
+msgid "Spectrum height mode"
+msgstr ""
+
+#. settings-schema.json->height_mode->options
+msgid "Use full panel height"
+msgstr ""
+
+#. settings-schema.json->height_mode->options
+msgid "Use custom height"
+msgstr ""
+
+#. settings-schema.json->height->description
+msgid "Custom spectrum height"
+msgstr ""
+
+#. settings-schema.json->vertical_alignment->description
+msgid "Spectrum vertical position"
+msgstr ""
+
+#. settings-schema.json->vertical_alignment->options
+msgid "Align to panel top"
+msgstr ""
+
+#. settings-schema.json->vertical_alignment->options
+msgid "Center in panel"
+msgstr ""
+
+#. settings-schema.json->vertical_alignment->options
+msgid "Align to panel bottom"
+msgstr ""
+
+#. settings-schema.json->separator->description
+msgid "Gap between spectrum bars"
+msgstr ""
+
+#. settings-schema.json->panel_color_mode->description
+msgid "Panel color mode"
+msgstr ""
+
+#. settings-schema.json->panel_color_mode->tooltip
+msgid "Automatically detect the panel background, or force the light/dark skin variant"
+msgstr ""
+
+#. settings-schema.json->cava_source->options
+#. settings-schema.json->panel_color_mode->options
+msgid "Auto detect"
+msgstr ""
+
+#. settings-schema.json->panel_color_mode->options
+msgid "Light panel"
+msgstr ""
+
+#. settings-schema.json->panel_color_mode->options
+msgid "Dark panel"
+msgstr ""
+
+#. settings-schema.json->show_tooltip->description
+msgid "Show spectrum details on hover"
+msgstr ""
+
+#. settings-schema.json->show_tooltip->tooltip
+msgid "Show versions, skin, visible bars, sensitivity and FPS. Installation help stays available when CAVA is missing."
+msgstr ""
+
+#. settings-schema.json->animation->title
+msgid "Audio Spectrum — Motion"
+msgstr ""
+
+#. settings-schema.json->animation->description
+msgid "Audio Spectrum motion settings"
+msgstr ""
+
+#. settings-schema.json->fps->description
+msgid "FPS"
+msgstr ""
+
+#. settings-schema.json->fps->options
+msgid "20 FPS"
+msgstr ""
+
+#. settings-schema.json->fps->options
+msgid "25 FPS"
+msgstr ""
+
+#. settings-schema.json->fps->options
+msgid "30 FPS"
+msgstr ""
+
+#. settings-schema.json->fps->options
+msgid "60 FPS"
+msgstr ""
+
+#. settings-schema.json->gravity->description
+msgid "Spectrum fall speed (higher is faster)"
+msgstr ""
+
+#. settings-schema.json->peak_hold->description
+msgid "Peak marker hold time (0 disables it)"
+msgstr ""
+
+#. settings-schema.json->peak_hold->units
+msgid "ms"
+msgstr ""
+
+#. settings-schema.json->reset->title
+msgid "Audio Spectrum — Reset"
+msgstr ""
+
+#. settings-schema.json->reset->description
+msgid "Audio Spectrum reset controls"
+msgstr ""
+
+#. settings-schema.json->restore_defaults->description
+msgid "Reset Audio Spectrum settings"
+msgstr ""
+
+#. settings-schema.json->restore_defaults->tooltip
+msgid "Reset every Audio Spectrum option to its original value"
+msgstr ""

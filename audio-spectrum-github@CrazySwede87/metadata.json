@@ -1,0 +1,9 @@
+{
+    "uuid": "audio-spectrum-github@CrazySwede87",
+    "name": "Audio Spectrum (GitHub)",
+    "description": "System audio spectrum for the Cinnamon panel with optional private CAVA.",
+    "version": "2.0",
+    "author": "CrazySwede87",
+    "website": "https://github.com/CrazySwede87/audio-spectrum-cinnamon",
+    "contributors": "claudiux"
+}
